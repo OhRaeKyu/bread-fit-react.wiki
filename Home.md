@@ -5,7 +5,7 @@
 
 <br>
 
-## 🥨 1.팀원 소개 및 역할<a id="chapter-0"></a>
+## 🥨 팀원 소개 및 역할<a id="chapter-0"></a>
 
 <table>
     <tr height="160px">
