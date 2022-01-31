@@ -9,22 +9,22 @@
 
 <table>
     <tr height="160px">
-        <td align="center" width="150px">
+        <td align="center" width="170px">
             <a href="https://github.com/yoojin-park19/bread-fit"><img height="120px" width="120px" src="https://github.com/yoojin-park19.png"/></a>
             <br />
             <strong>박유진</strong>
         </td>
-        <td align="center" width="150px">
+        <td align="center" width="170px">
             <a href="https://github.com/Sangdon1029"><img height="120px" width="120px" src="https://github.com/Sangdon1029.png"/></a>
             <br />
             <strong>김상돈</strong>
         </td>
-        <td align="center" width="150px">
+        <td align="center" width="170px">
             <a href="https://github.com/OhRaeKyu"><img height="120px" width="120px" src="https://github.com/OhRaeKyu.png"/></a>
             <br />
             <strong>오래규</strong>
         </td>
-        <td align="center" width="150px">
+        <td align="center" width="170px">
             <a href="https://github.com/ongddree"><img height="120px" width="120px" src="https://github.com/ongddree.png"/></a>
             <br />
             <strong>박서영</strong>
@@ -33,28 +33,29 @@
 </table>
 <table>
     <tr>
-        <td width="150px">
+        <td width="170px">
             <ul>
             <li>홈 페이지</li> 
             <li>게시물 페이지</li>
             </ul>
         </td>
-        <td width="150px">
+        <td width="170px">
             <ul>
             <li>상품 페이지</li> 
             <li>팔로워 페이지</li>
             </ul>
         </td>
-        <td width="150px">
+        <td width="170px">
             <ul>
             <li>프로필 페이지</li>
             <li>게시물 페이지</li> 
             <li>오늘의 빵</li>
             </ul>
         </td>
-        <td width="150px">
+        <td width="170px">
             <ul>
             <li>로그인 페이지</li> 
+            <li>회원가입 페이지</li> 
             <li>스플래쉬 페이지</li>
             </ul>
         </td>
